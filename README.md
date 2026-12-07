@@ -179,7 +179,7 @@ Godavari Institute of Engineering and Technology
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=firefox&logoColor=white)](https://harikrishna.is-a-good.dev/)
 [![Blog](https://img.shields.io/badge/Blog-2D2D2D?style=for-the-badge&logo=hashnode&logoColor=white)](https://harikrishna.hashnode.dev/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anemharikrishna@gmail.com)
-
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@SyntaxInFocus)
 </div>
 
 ---
